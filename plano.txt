@@ -1,0 +1,15 @@
+
+1 mostrador tensao
+1 carregador 19v, a entrada de tensao usa logo 3 diodos
+1 modulo usb -c ver os padroes usb para usar
+1 estacao de painel solar ---> usar com regulador ---> 16 volts
+
+
+#sobre usb-c https://imiapower.com/fast-charging-usb-c-protocols-guide/#:~:text=With%20so%20many%20devices%20and%20protocols%20in,%E2%80%94%20and%20Power%20Delivery%20is%20the%20backbone.
+
+
+#meu smarthphone usa usb-2.0 entao cerca de no maximo 60w
+
+#detalhes:https://www.sammobile.com/news/galaxy-m15-5g-battery-fast-charging-fcc/
+
+#maximo para meu telefone sao 25w
